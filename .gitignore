@@ -1,0 +1,15 @@
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+.DS_Store
+*.jks
+*.keystore
+secrets.properties
+*.env
+/recordings/
+*.m4a
+*.wav
+*.mp3

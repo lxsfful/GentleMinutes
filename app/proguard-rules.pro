@@ -1,0 +1,2 @@
+-keep class com.lx.gentleminutes.domain.model.** { *; }
+-keep class com.lx.gentleminutes.data.** { *; }
